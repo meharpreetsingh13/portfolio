@@ -1,12 +1,11 @@
-# portfolio# Portfolio Website v2 — Built with Intention
+# Portfolio Website v2 — Built with Intention
 
 A premium, high-performance developer portfolio showcasing data pipelines, machine learning systems, and robotics architectures. This space rejects generic templates to create an authentic, scannable, and cinematic developer experience.
 
-✨ **Live Site:** [meharpreet.dev](https://github.com/meharpreetsingh13) *(Update link as needed)*
 
 ---
 
-## 🛠️ The Technical Stack
+## Technical Stack
 
 The architecture balances lightweight visual assets with clean, structured layout scripts:
 
@@ -18,7 +17,7 @@ The architecture balances lightweight visual assets with clean, structured layou
 
 ---
 
-## 💎 Core Engineering Features
+## Core Engineering Features
 
 ### 1. Interactive 3D WebGL Background (`Three.js`)
 * Procedurally builds a particle array consisting of **900 non-clipping node objects** floating dynamically through a spatial vector space.
@@ -36,7 +35,7 @@ The architecture balances lightweight visual assets with clean, structured layou
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 portfolio/
