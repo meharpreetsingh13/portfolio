@@ -1,6 +1,6 @@
 # Portfolio Website 
 
-A premium, high-performance developer portfolio showcasing data pipelines, machine learning systems, and robotics architectures. This space rejects generic templates to create an authentic, scannable, and cinematic developer experience.
+A high-quality, high-performance developer portfolio showcasing data pipelines, machine learning systems, and robotics architectures. This space rejects generic templates to create an authentic, scannable, and cinematic developer experience.
 
 
 ---
